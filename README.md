@@ -46,4 +46,4 @@ Este projeto está sob a licença MIT.
 
 ---
 
-> Desenvolvido com ❤️ por [Seu Nome](https://github.com/seu-usuario)
+> Desenvolvido por [Guilherme Silva](https://github.com/remix-pc)
